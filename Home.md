@@ -1,4 +1,4 @@
-#MODELLAZIONE MESTOLO
+# MODELLAZIONE MESTOLO
 ## Procedimento modellazione manico
 Per prima cosa ho inserito le 3 foto ( vista frontale laterale e dall’alto dell’oggetto).
 ![](https://raw.githubusercontent.com/SilviaGenovese/labmod17_ex1/master/img/tutorial/cattura%2018.PNG)
